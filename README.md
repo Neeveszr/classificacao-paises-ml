@@ -56,8 +56,8 @@ Os valores iniciais dos campos na interface são as medianas da base de treino.
 **1. Clone o repositório**
 
 ```bash
-git clone https://github.com/Neeveszr/app-paises.git
-cd app-paises
+git clone https://github.com/Neeveszr/classificacao-paises-ml.git
+cd classificacao-paises-ml
 ```
 
 **2. Crie e ative um ambiente virtual**
@@ -91,7 +91,7 @@ O app abre em `http://localhost:8501`.
 ## 📁 Estrutura do repositório
 
 ```
-app-paises/
+classificacao-paises-ml/
 ├── app.py               # Interface Streamlit
 ├── modelo_paises.pkl    # Pipeline treinado + colunas + nomes dos grupos
 ├── requirements.txt     # Dependências com versões fixas
